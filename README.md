@@ -10,7 +10,7 @@ My work combines systems programming, cybersecurity research, automation pipelin
 
 ### **Backend, Systems & Low-Level Development**
 - High-performance native applications (Windows/Linux)
-- Systems programming & tooling (C++, Nim, C#, Python, Java, Kotlin)
+- Systems programming & tooling (C++, C#, Python, Java, Kotlin)
 - Hardware-assisted virtualization (KVM/QEMU) & sandbox architectures
 - Secure, optimized, scalable backend systems
 - CLI-first tooling, modular architectures, plugin systems
@@ -75,7 +75,6 @@ My work combines systems programming, cybersecurity research, automation pipelin
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Nim](https://img.shields.io/badge/Nim-F3D400?style=for-the-badge&logo=nim&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -141,7 +140,7 @@ My work combines systems programming, cybersecurity research, automation pipelin
 
 ---
 
-- 🚀 **+33 Additional Projects**
+- 🚀 **+40 Additional Projects**
 
 ---
 
