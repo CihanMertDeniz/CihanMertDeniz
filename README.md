@@ -1,147 +1,107 @@
-⚡ Software & Security Engineer Specializing in Systems, Automation, and Privacy
+<h1 align="center">Cihan Mert Deniz</h1>
 
-I design and build high-performance cross-platform software, security-focused tooling, privacy frameworks, virtualization-based sandboxes, secure data destruction utilities, real-time vulnerability analysis systems, and more across the wider systems and security ecosystem.
+<h3 align="center">Quantitative Developer & Researcher | Systems Engineer</h3>
 
-My work combines systems programming, cybersecurity research, automation pipelines, and developer tooling to create reliable, efficient, and security-driven solutions.
+<p align="center">
+  Algorithmic trading · Quantitative development · Systems engineering
+</p>
 
----
-
-## 🛠️ Core Competencies
-
-### **Backend, Systems & Low-Level Development**
-- High-performance native applications (Windows/Linux)
-- Systems programming & tooling (C++, C#, Python, Java, Kotlin)
-- Hardware-assisted virtualization (KVM/QEMU) & sandbox architectures
-- Secure, optimized, scalable backend systems
-- CLI-first tooling, modular architectures, plugin systems
-
-### **Cybersecurity & Privacy Engineering**
-- Network traffic inspection, threat detection logic, behavioral analysis
-- Privacy-layer architecture: log suppression, tracker blocking, OS-level obfuscation
-- CVE ingestion pipelines (NVD / MITRE) & vulnerability intelligence systems
-- YARA-based detection engines, exploit signature mapping
-- Secure data destruction methodologies & compliance-oriented tooling
-- Security automation, monitoring frameworks & stealth-focused utilities
-
-### **Automation, Bots & Internal Tooling**
-- Cross-platform automation ecosystems (Windows/Linux/Android)
-- Task orchestration, scriptable bot frameworks, workflow engines
-- Real-time data processing applications (desktop/CLI)
-- Web scraping and custom data pipeline implementations
-
-### **Reverse Engineering & Security Research**
-- Static & dynamic binary analysis (x86/ARM)
-- Malware behavior profiling & obfuscation/packer detection
-- Forensic analysis of Windows subsystems
-- Steganography methods, covert channel research, anomaly detection
-
-### **Web & Cloud / SaaS Engineering**
-- Full-stack applications (React, Node.js)
-- REST/GraphQL API design, secure auth flows, token-based security
-- Microservices & containerized deployments (Docker)
-- Security-focused SaaS architecture with mobile/device constraints
-
-### **DevOps, Reliability & Development Ecosystems**
-- CI/CD pipelines with secure build flows
-- Dependency hygiene, reproducible builds, environment isolation
-- Profiling, debugging, performance tracing across platforms  
-
-### **Mobile (Selective Scope)**
-- Flutter-based prototypes with offline-first design
-- Local AI inference on-device for privacy-preserving applications
-
+<p align="center">
+  <a href="https://cmdeniz.dev"><img src="https://img.shields.io/badge/Website-cmdeniz.dev-5b5bd6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://linkedin.com/in/cihanmertdeniz"><img src="https://img.shields.io/badge/LinkedIn-cihanmertdeniz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:contact@cmdeniz.dev"><img src="https://img.shields.io/badge/Email-contact%40cmdeniz.dev-101a2e?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
+</p>
 
 ---
 
-## 🔐 Cybersecurity Engineering Focus
+I build fully automated trading end to end: market data pipelines, research and validation, backtesting and charting tools, and live automated execution on futures markets.
 
-| Domain | Description |
-|--------|-------------|
-| **Detection Engineering** | Exploit pattern modeling, behavioral signatures, YARA rule engineering, CVE-to-signal correlation |
-| **Digital Privacy Tooling** | OS-level obfuscation, log minimization, tracker suppression, hardware ID masking |
-| **Threat Intelligence Engineering** | CVE ingestion pipelines, NVD/MITRE syncing, custom vulnerability feeds, enrichment logic |
-| **Red Team Simulation** | MITM techniques, rogue AP setups, packet injection, traffic manipulation & interception tooling |
-| **Secure Data Destruction** | Compliance-grade shredding workflows, multi-pass sanitization, entropy-based wiping strategies |
-| **SaaS & Cloud Security** | Threat modeling, secure DevOps workflows, least-privilege service architecture |
-| **Cryptography & Wallet Security** | Key derivation (BIP32/39/44), wallet hardening, blockchain security, signature validation |
-| **Reverse Engineering Support** | Static/dynamic analysis tooling, telemetry extraction, artifact correlation |
-| **Automation for Security Ops** | Automated scanning, pipeline scripting, CLI-based orchestration systems |
+| 3+ | 900+ | 32 | 50+ |
+|:---:|:---:|:---:|:---:|
+| years building software | research studies | validated strategies | projects built |
 
 ---
 
-## 📚 Tech Stack & Tools
+## Approach
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+| Stage | What happens |
+|---|---|
+| **01 · Research** | Every idea starts as a measured question: order flow and microstructure, intraday seasonality, academic paper replication, alpha decay and capacity. |
+| **02 · Validation** | A backtest is only a claim until it survives the tests built to break it: walk-forward, Deflated Sharpe Ratio & PBO, an automatic lookahead-bias guard, Monte Carlo, and fills that really traded. |
+| **03 · Execution** | What survives goes live, fully automated: a multi-strategy portfolio on futures, with my own execution add-ons and portfolio-level risk control. |
+
+---
+
+## Trading systems
+
+- **Automated Multi-Strategy Trading System**
+  Live, fully automated multi-strategy portfolio on futures. Python strategy engine, custom C# execution add-ons, portfolio-level risk-based sizing and a kill switch.
+
+- **Quant Research & Backtesting Platform**
+  Desktop research platform: strategy backtesting and job queue, results analytics, risk reports, a trade journal and live market data connections.
+
+- **Charting Engine & Market Replay**
+  My own high-performance chart engine: candles, ticks and seconds, drawing tools, indicators, and market replay that steps through tick and second data inside any timeframe with a paper account updated on every tick.
+
+- **Strategy Validation Framework**
+  Walk-forward, an automatic lookahead-bias guard (truncation and scrambled-future tests), Deflated Sharpe Ratio, PBO, Monte Carlo resampling and fill-price audits. 32 strategies passed.
+
+- **Order Flow & Market Data Infrastructure**
+  Tick and Level 2 recorders for futures, FX / CFD and crypto, depth-of-market heat maps, footprint and volume profile, options-flow / GEX views, gap repair and back-adjusted continuous contracts.
+
+- **Prop-Firm Risk Simulator**
+  Historical and Monte Carlo simulation of funded-account rules (trailing drawdown, daily loss, consistency, fees) with the expected value per attempt. Compiled with Numba: 5x faster, identical results.
+
+> Trading code and strategy research are private.
+
+---
+
+## Quant skills
+
+| Area | Skills |
+|---|---|
+| **Research & Statistics** | Backtesting (tick / second level) · walk-forward / out-of-sample validation · Deflated Sharpe Ratio, PBO · lookahead / data-leakage detection · Monte Carlo / bootstrapping · hypothesis testing · alpha decay & capacity analysis · academic paper replication |
+| **Markets & Microstructure** | Order flow (footprint, delta, Level 2 depth) · volume profile · intraday seasonality · futures contract mechanics · options flow / GEX |
+| **Execution & Trading Systems** | Automated execution & order management · NinjaTrader 8 & MetaTrader 5 integrations · fill realism & slippage measurement · paper & forward testing |
+| **Risk & Portfolio** | Risk-based position sizing · multi-strategy portfolios · correlation control · drawdown control & kill switch · prop-firm risk modelling |
+| **Data & Performance** | Tick & Level 2 pipelines · Parquet / Arrow · Numba · multiprocessing · CUDA |
+
+---
+
+## Engineering & security
+
+- **[DocFind](https://pypi.org/project/docfind/)**: cross-platform document indexing & search engine (SQLite FTS5, multi-format parsing, CLI + PyQt5 GUI). Published on PyPI.
+- **Lightweight Virtualized Sandbox**: high-performance Linux sandbox on Windows hosts using hardware-assisted virtualization (KVM / QEMU).
+- **OS-Level Privacy Framework**: log suppression, tracker blocking and layered system hardening.
+- **Real-Time Vulnerability Assistant**: editor extension that flags vulnerable code as you write and suggests fixes.
+- **Security Intelligence Aggregator**: CVE ingestion and enrichment from NVD / MITRE.
+- **Secure Data Destruction Utility**: cross-platform, compliance-oriented multi-pass file sanitization.
+
+**Security (defensive):** detection engineering · network defense & traffic analysis · secure systems design & privacy hardening · threat intelligence · reverse engineering (IDA Pro, Ghidra, x64dbg)
+
+**+ 44 more projects** across systems, automation and tooling.
+
+---
+
+## Tech stack
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Numba](https://img.shields.io/badge/Numba-00A3E0?style=for-the-badge&logo=numba&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![Apache Arrow](https://img.shields.io/badge/Parquet_%2F_Arrow-50ABF1?style=for-the-badge&logo=apacheparquet&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
-
----
-
-## 🛠️ Reverse Engineering & Debugging Tools
-
-![IDA Pro](https://img.shields.io/badge/IDA_Pro-00599C?style=for-the-badge&logo=ida-pro&logoColor=white)
-![Ghidra](https://img.shields.io/badge/Ghidra-FB713D?style=for-the-badge&logo=ghidra&logoColor=white)
-![Binary Ninja](https://img.shields.io/badge/Binary_Ninja-003366?style=for-the-badge&logo=binary-ninja&logoColor=white)
-![x64dbg](https://img.shields.io/badge/x64dbg-FA7223?style=for-the-badge&logo=x64dbg&logoColor=white)
-![x32dbg](https://img.shields.io/badge/x32dbg-FA7223?style=for-the-badge&logo=x32dbg&logoColor=white)
-
----
-
-## 📂 Highlighted Projects
-*(Project names and certain details anonymized for confidentiality)*
-
-- **Modular IDE & GUI Builder**  
-  A lightweight, extensible development environment featuring a modular plugin system and modern UI components.
-
-- **OS-Level Privacy Framework**  
-  Log suppression, tracker blocking, and layered security with hardware-level obfuscation techniques.
-
-- **Secure Data Destruction Utility**  
-  Cross-platform file sanitization tool implementing compliance-oriented data destruction standards.
-
-- **Lightweight Virtualized Sandbox Environment**  
-  High-performance Linux sandbox running on Windows hosts using hardware-accelerated virtualization.
-
-- **Real-Time Vulnerability Assistant**  
-  Editor-integrated security tool offering continuous vulnerability detection and remediation suggestions.
-
-- **Security Intelligence Aggregator**  
-  CVE metadata aggregation and syncing from major public vulnerability databases.
-
-- **Automated Blockchain-Integrated Trading Engine**  
-  Rule-based automated trading system with blockchain-backed execution and portfolio mirroring.
-
-- **Cross-Platform Automation Toolkit**  
-  Scriptable automation solution with workflow orchestration and an interactive CLI interface.
-
-- **DocFind** 
-  Cross-Platform Document Indexing & Search Engine
-  Full-text search and document indexing system with SQLite FTS5, multi-format parsing, hex-based fallback extraction, optional ripgrep acceleration, and both CLI + PyQt5 GUI interfaces.
-  (Published on PyPI — public & open-source)
-
----
-
-- 🚀 **+40 Additional Projects**
-
----
-
-*This profile is actively evolving as I explore new territories in cybersecurity, system internals, reverse engineering, and AI-driven automation.*
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
