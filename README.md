@@ -72,7 +72,11 @@ I research, validate and automate systematic trading strategies for futures mark
 
 - **[DocFind](https://pypi.org/project/docfind/)**: cross-platform document indexing & search engine (SQLite FTS5, multi-format parsing, CLI + PyQt5 GUI). Published on PyPI.
 - **Lightweight Virtualized Sandbox**: Linux sandbox on Windows hosts using hardware-assisted virtualization (KVM / QEMU).
-- **Real-Time Vulnerability Assistant**: editor extension that flags vulnerable code as you write and suggests fixes.
+- **USB Security Tool**: real-time monitoring of USB devices with policy enforcement (Qt, cross-platform).
+- **Encrypted File Vault**: cross-platform desktop application for encrypting and managing sensitive files locally (AES-256, PBKDF2).
+- **Encrypted LAN Messaging**: peer-to-peer messaging on the local network, without a server (C#, .NET 6).
+- **Network Privacy Application** (prototype): proxy chaining with a connection kill switch (C++, Qt).
+- **Real-Time Vulnerability Assistant** (prototype): editor extension that detects vulnerable code in real time and recommends fixes (TypeScript).
 - **Security Intelligence Aggregator**: CVE ingestion and enrichment from NVD / MITRE.
 
 **Security (defensive):** detection engineering · network defense & traffic analysis · secure systems design & privacy hardening · reverse engineering (IDA Pro, Ghidra, x64dbg)
