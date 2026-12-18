@@ -14,11 +14,11 @@
 
 ---
 
-I build fully automated trading end to end: research and validation, backtesting and charting tools, and live automated execution on futures markets.
+I research, validate and automate systematic trading strategies for futures markets, and build the research, backtesting and execution software behind them.
 
-| 3+ | 900+ | 32 | 50+ |
-|:---:|:---:|:---:|:---:|
-| years building software | research studies | validated strategies | projects built |
+| 900+ | 32 |
+|:---:|:---:|
+| documented research studies | strategies taken through full validation |
 
 ---
 
@@ -26,31 +26,31 @@ I build fully automated trading end to end: research and validation, backtesting
 
 | Stage | What happens |
 |---|---|
-| **01 · Research** | Every idea starts as a measured question: order flow and microstructure, intraday seasonality, academic paper replication, alpha decay and capacity. |
-| **02 · Validation** | A backtest is only a claim until it survives the tests built to break it: walk-forward, Deflated Sharpe Ratio & PBO, an automatic lookahead-bias guard, Monte Carlo, and fills that really traded. |
-| **03 · Execution** | What survives goes live, fully automated: a multi-strategy portfolio on futures, with my own execution add-ons and portfolio-level risk control. |
+| **01 · Research** | Every idea starts as a measurable question: order flow and microstructure, intraday seasonality, academic paper replication, alpha decay and capacity. |
+| **02 · Validation** | A backtest is only a claim until it survives the tests built to break it: walk-forward, Deflated Sharpe Ratio & PBO, an automatic lookahead-bias guard, Monte Carlo and fill-price audits. |
+| **03 · Execution** | What survives goes live, fully automated: a multi-strategy portfolio on futures, with my own execution add-ons and portfolio-level risk control. Live executions are compared with the backtest. |
 
 ---
 
 ## Trading systems
 
 - **Automated Multi-Strategy Trading System**
-  Live, fully automated multi-strategy portfolio on futures. Python strategy engine, custom C# execution add-ons, portfolio-level risk-based sizing and a kill switch.
+  Live, fully automated multi-strategy portfolio on futures. Python strategy engine, custom C# execution add-ons, portfolio-level risk-based sizing, and a kill switch that stops new trades when results leave their expected range.
 
 - **Quant Research & Backtesting Platform**
   Desktop research platform: strategy backtesting and job queue, results analytics, risk reports, a trade journal and live market data connections.
 
 - **Charting Engine & Market Replay**
-  My own high-performance chart engine: candles, ticks and seconds, drawing tools, indicators, and market replay that steps through tick and second data inside any timeframe with a paper account updated on every tick.
+  Custom charting engine with tick, second and time-based charts, drawing tools, indicators, and market replay that steps through tick data inside any timeframe with a simulated account.
 
 - **Strategy Validation Framework**
-  Walk-forward, an automatic lookahead-bias guard (truncation and scrambled-future tests), Deflated Sharpe Ratio, PBO, Monte Carlo resampling and fill-price audits. 32 strategies passed.
+  The checks applied to every strategy: walk-forward, an automatic lookahead-bias guard (truncation and scrambled-future tests), Deflated Sharpe Ratio, PBO, Monte Carlo resampling and fill-price audits.
 
-- **Order Flow & Market Data Infrastructure**
-  Tick and Level 2 recorders for futures, FX / CFD and crypto, depth-of-market heat maps, footprint and volume profile, options-flow / GEX views, gap repair and back-adjusted continuous contracts.
+- **Order Flow & Microstructure Tools**
+  Tick and Level 2 recording for futures, FX and crypto, with depth heat maps, footprint and volume profile, gap repair and back-adjusted continuous contracts.
 
-- **Prop-Firm Risk Simulator**
-  Historical and Monte Carlo simulation of funded-account rules (trailing drawdown, daily loss, consistency, fees) with the expected value per attempt. Compiled with Numba: 5x faster, identical results.
+- **Drawdown-Constrained Risk Simulator**
+  Historical and Monte Carlo simulation of a portfolio under trailing-drawdown, daily-loss and cost constraints. Compiled with Numba: 5x faster, identical results.
 
 > Trading code and strategy research are private.
 
@@ -61,25 +61,21 @@ I build fully automated trading end to end: research and validation, backtesting
 | Area | Skills |
 |---|---|
 | **Research & Statistics** | Backtesting (tick / second level) · walk-forward / out-of-sample validation · Deflated Sharpe Ratio, PBO · lookahead / data-leakage detection · Monte Carlo / bootstrapping · hypothesis testing · alpha decay & capacity analysis · academic paper replication |
-| **Markets & Microstructure** | Order flow (footprint, delta, Level 2 depth) · volume profile · intraday seasonality · futures contract mechanics · options flow / GEX |
-| **Execution & Trading Systems** | Automated execution & order management · NinjaTrader 8 & MetaTrader 5 integrations · fill realism & slippage measurement · paper & forward testing |
-| **Risk & Portfolio** | Risk-based position sizing · multi-strategy portfolios · correlation control · drawdown control & kill switch · prop-firm risk modelling |
-| **Data & Performance** | Tick & Level 2 pipelines · Parquet / Arrow · Numba · multiprocessing · CUDA |
+| **Markets & Microstructure** | Order flow (footprint, delta, Level 2 depth) · volume profile · intraday seasonality · futures contract mechanics · options flow & dealer gamma exposure |
+| **Execution & Trading Systems** | Automated execution & order management · broker platform integration (NinjaTrader, MetaTrader) · fill realism & slippage measurement · live vs. backtest comparison |
+| **Risk & Portfolio** | Risk-based position sizing · multi-strategy portfolios · correlation control · drawdown control & kill switch |
+| **Data & Performance** | Tick & Level 2 recording · Parquet / Arrow · Numba · multiprocessing · CUDA |
 
 ---
 
 ## Engineering & security
 
 - **[DocFind](https://pypi.org/project/docfind/)**: cross-platform document indexing & search engine (SQLite FTS5, multi-format parsing, CLI + PyQt5 GUI). Published on PyPI.
-- **Lightweight Virtualized Sandbox**: high-performance Linux sandbox on Windows hosts using hardware-assisted virtualization (KVM / QEMU).
-- **OS-Level Privacy Framework**: log suppression, tracker blocking and layered system hardening.
+- **Lightweight Virtualized Sandbox**: Linux sandbox on Windows hosts using hardware-assisted virtualization (KVM / QEMU).
 - **Real-Time Vulnerability Assistant**: editor extension that flags vulnerable code as you write and suggests fixes.
 - **Security Intelligence Aggregator**: CVE ingestion and enrichment from NVD / MITRE.
-- **Secure Data Destruction Utility**: cross-platform, compliance-oriented multi-pass file sanitization.
 
-**Security (defensive):** detection engineering · network defense & traffic analysis · secure systems design & privacy hardening · threat intelligence · reverse engineering (IDA Pro, Ghidra, x64dbg)
-
-**+ 44 more projects** across systems, automation and tooling.
+**Security (defensive):** detection engineering · network defense & traffic analysis · secure systems design & privacy hardening · reverse engineering (IDA Pro, Ghidra, x64dbg)
 
 ---
 
