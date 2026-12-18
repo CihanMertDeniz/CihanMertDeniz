@@ -7,12 +7,14 @@
 </p>
 
 <p align="center">
-  <a href="https://cmdeniz.dev"><img src="https://img.shields.io/badge/Website-cmdeniz.dev-5b5bd6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>  <a href="mailto:contact@cmdeniz.dev"><img src="https://img.shields.io/badge/Email-contact%40cmdeniz.dev-101a2e?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
+  <a href="https://cmdeniz.dev"><img src="https://img.shields.io/badge/Website-cmdeniz.dev-5b5bd6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://linkedin.com/in/cihanmertdeniz"><img src="https://img.shields.io/badge/LinkedIn-cihanmertdeniz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:contact@cmdeniz.dev"><img src="https://img.shields.io/badge/Email-contact%40cmdeniz.dev-101a2e?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
 </p>
 
 ---
 
-I build fully automated trading end to end: market data pipelines, research and validation, backtesting and charting tools, and live automated execution on futures markets.
+I build fully automated trading end to end: research and validation, backtesting and charting tools, and live automated execution on futures markets.
 
 | 3+ | 900+ | 32 | 50+ |
 |:---:|:---:|:---:|:---:|
